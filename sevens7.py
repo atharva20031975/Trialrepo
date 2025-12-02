@@ -1,0 +1,15 @@
+import numpy as np
+
+
+A = np.array([[1, 2],
+              [3, 4]])
+
+B = np.array([[5, 6],
+              [7, 8]])
+
+
+C = np.dot(A ,B) 
+
+print("Matrix A:\n", A)
+print("Matrix B:\n", B)
+print("A * B (Matrix Multiplication):\n", C)
